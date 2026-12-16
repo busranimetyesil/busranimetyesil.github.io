@@ -1,3 +1,3 @@
-Nimet Yesil | Engineering & Design
-
-Upload all contents to https://github.com/busranimetyesil/busranimetyesil.github.io on main, preserving assets subfolders. Published URL: https://busranimetyesil.github.io/. Poppins uses Google Fonts with Arial fallback. Existing reports retain original credits and may contain instructor comments or draft notes; review before public distribution. No unverified email, dates or job titles are included.
+# Nimet Yesil portfolio
+Upload all files and folders at the repository root, including assets/canva, assets/projects and assets/writing. GitHub Pages: main / root.
+The Canva images are extracted and optimized as WebP; no manual image uploads are needed. Review Amazon visuals and any third-party or team material for publication permission. The third Amazon entry is intentionally general; the source does not provide its role or dates. The full thesis is not supplied; to add it, place it in assets/writing/earrings-thesis.pdf and link from thesis.html. The Canva and balsa report give different failure loads, so the homepage does not state a numerical result. Existing reports are retained.
